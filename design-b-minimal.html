@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>김도현 — 프로필 (시안 B: 미니멀)</title>
+<style>
+  :root {
+    --bg: #FFFFFF;
+    --ink: #17222E;
+    --gray: #6B7A89;
+    --line: #E7EBEF;
+    --harbor: #0E5A6D;   /* 단일 포인트: 항만 청록 */
+    --harbor-bg: #EAF3F5;
+    --sans: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "맑은 고딕", sans-serif;
+    --mono: "SF Mono", Consolas, "D2Coding", monospace;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto;} }
+
+  body { font-family: var(--sans); background: var(--bg); color: var(--ink); line-height: 1.75; font-size: 16px; }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 0 22px; }
+
+  header { padding: 84px 0 48px; }
+  .eyebrow { font-size: 13px; font-weight: 700; color: var(--harbor); letter-spacing: .06em; }
+  h1 { margin-top: 14px; font-size: clamp(26px, 5.6vw, 40px); font-weight: 800; letter-spacing: -0.035em; line-height: 1.3; }
+  h1 em { font-style: normal; color: var(--harbor); }
+  .sub { margin-top: 14px; font-size: 17px; color: var(--gray); font-weight: 500; }
+  .intro { margin-top: 26px; font-size: 15.5px; color: #3C4B5A; }
+  .intro p + p { margin-top: 10px; }
+
+  .quick { margin-top: 40px; display:flex; flex-wrap:wrap; gap: 8px; }
+  .chip {
+    font-size: 13px; font-weight: 600; color: var(--harbor);
+    background: var(--harbor-bg); border-radius: 999px; padding: 6px 14px;
+  }
+  .chip b { font-family: var(--mono); font-weight: 700; }
+
+  section { padding: 44px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 14px; font-weight: 800; letter-spacing: .1em; color: var(--gray); text-transform: uppercase; margin-bottom: 22px; }
+
+  .fact { display:grid; grid-template-columns: 110px 1fr; gap: 18px; padding: 13px 0; border-bottom: 1px solid var(--line); }
+  .fact:last-child { border-bottom:none; }
+  .fact b { font-family: var(--mono); font-size: 15px; color: var(--harbor); font-weight: 700; padding-top: 2px; }
+  .fact p { font-size: 14.5px; color: #3C4B5A; }
+  .fact p strong { color: var(--ink); }
+  @media (max-width: 480px){ .fact { grid-template-columns: 1fr; gap: 2px; } }
+
+  .job h3, .proj h3 { font-size: 17px; font-weight: 800; letter-spacing: -0.02em; }
+  .meta { font-family: var(--mono); font-size: 12.5px; color: var(--gray); margin-top: 3px; }
+  .star { margin-top: 18px; }
+  .star .row { padding: 10px 0; border-top: 1px solid var(--line); display:grid; grid-template-columns: 56px 1fr; gap: 16px; }
+  .star .row b { font-size: 12px; font-weight: 800; color: var(--gray); letter-spacing: .06em; padding-top: 4px; }
+  .star .row p { font-size: 14.5px; color: #3C4B5A; }
+  .result-hl { color: var(--harbor); font-weight: 700; }
+
+  .proj ul { margin-top: 12px; padding-left: 18px; font-size: 14.5px; color: #3C4B5A; }
+  .proj li + li { margin-top: 4px; }
+  .award { display:inline-block; margin-top: 14px; font-size: 12.5px; font-weight: 700; color: var(--harbor); background: var(--harbor-bg); border-radius: 999px; padding: 4px 12px; }
+
+  .cert-row { display:grid; grid-template-columns: 64px 1fr 78px; gap: 14px; padding: 11px 0; border-bottom: 1px solid var(--line); font-size: 14.5px; }
+  .cert-row:last-child { border-bottom:none; }
+  .cert-row .cat { font-size: 12px; font-weight: 700; color: var(--gray); padding-top: 3px; }
+  .cert-row .d { font-family: var(--mono); font-size: 12.5px; color: var(--gray); text-align: right; }
+  .note { margin-top: 12px; font-size: 12.5px; color: var(--gray); }
+
+  .learn { background: #F7F9FA; border-radius: 12px; padding: 18px 20px; font-size: 14.5px; color:#3C4B5A; }
+  .learn + .learn { margin-top: 10px; }
+  .learn b { color: var(--ink); }
+
+  footer { border-top: 1px solid var(--line); padding: 44px 0 90px; }
+  .contact { display:flex; flex-wrap:wrap; gap: 12px; align-items:center; }
+  .email { font-family: var(--mono); font-size: 14.5px; color: var(--ink); background:#F7F9FA; border-radius: 10px; padding: 9px 15px; }
+  .copy-btn {
+    font-family: var(--sans); font-size: 13.5px; font-weight: 700;
+    background: var(--harbor); color:#fff; border:none; border-radius: 10px; padding: 10px 18px; cursor:pointer;
+  }
+  .copy-btn:hover { background:#0B4756; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--harbor); outline-offset: 2px; }
+  .foot-meta { margin-top: 14px; font-size: 13px; color: var(--gray); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="eyebrow">생산관리 지향 · 부산/창원</p>
+  <h1>재고조사 <em>2일 → 1일</em>,<br>개선으로 증명합니다</h1>
+  <p class="sub">조선·기자재 생산관리를 지향하는 김도현입니다</p>
+  <div class="intro">
+    <p>대성정밀(주)에서 9개월간 자재 입출고와 재고 관리를 맡으며, 재고 정리 방식을 개선해 월말 재고조사 시간을 절반으로 줄였습니다.</p>
+    <p>기계공학과 졸업 후 생산관리 직무로 방향을 잡았고, 지게차운전기능사·컴퓨터활용능력 2급을 보유하고 있습니다. 최근에는 생성형 AI 실무 활용 과정을 수강하며 업무 효율화 방법을 계속 익히고 있습니다.</p>
+  </div>
+  <div class="quick" aria-label="핵심 요약">
+    <span class="chip">실무 <b>9개월</b></span>
+    <span class="chip">재고조사 <b>2일→1일</b></span>
+    <span class="chip">지게차 · 컴활 2급</span>
+    <span class="chip">헌혈 <b>32회</b></span>
+  </div>
+</header>
+
+<section>
+  <h2>강점</h2>
+  <div class="fact"><b>2일→1일</b><p><strong>재고 정리 방식 개선</strong>으로 월말 재고조사 소요 시간 단축 (대성정밀 근무 중 실적)</p></div>
+  <div class="fact"><b>9개월</b><p><strong>엑셀 기반 자재 입출고·재고 관리</strong> 실무 — 매일 재고 현황 공유, 생산일보 취합·보고</p></div>
+  <div class="fact"><b>자격 2종</b><p><strong>지게차운전기능사</strong>(2023.09) · <strong>컴퓨터활용능력 2급</strong>(2022.11)</p></div>
+  <div class="fact"><b>21시간</b><p><strong>생성형 AI 실무 활용 과정</strong> 수강 중 (한국품질재단, 2026.08)</p></div>
+  <div class="fact"><b>32회</b><p><strong>헌혈 32회</strong> (헌혈유공장 은장) — 꾸준함을 기록으로 증명</p></div>
+</section>
+
+<section class="job">
+  <h2>경력</h2>
+  <h3>대성정밀(주) — 생산지원팀 사무보조</h3>
+  <p class="meta">2025.03 – 2025.11 (9개월)</p>
+  <div class="star">
+    <div class="row"><b>상황</b><p>자재 입출고 내역을 엑셀로 정리하고 매일 재고 현황을 공유. 기존 방식으로는 월말 재고조사에 이틀 소요.</p></div>
+    <div class="row"><b>과제</b><p>반복 업무의 비효율을 줄이고 재고조사 시간을 단축할 방법 마련.</p></div>
+    <div class="row"><b>행동</b><p>재고 정리 방식을 변경해 조사 준비 과정을 간소화.</p></div>
+    <div class="row"><b>결과</b><p><span class="result-hl">월말 재고조사 소요 시간 2일 → 1일로 단축.</span> 생산일보 취합·팀장 보고, 협력업체 발주서 작성 보조 수행.</p></div>
+  </div>
+</section>
+
+<section class="proj">
+  <h2>프로젝트</h2>
+  <h3>졸업작품 — 소형 컨베이어 분류 장치</h3>
+  <p class="meta">2024.09 – 2024.12 · 4인 팀 · 기구 설계·조립 담당</p>
+  <ul>
+    <li>센서로 물체 크기를 판별해 3방향으로 자동 분류하는 장치 제작</li>
+    <li>팀 내에서 기구 설계와 조립 파트를 맡아 수행</li>
+  </ul>
+  <span class="award">교내 경진대회 장려상</span>
+</section>
+
+<section>
+  <h2>자격 · 교육 · 학력</h2>
+  <div class="cert-row"><span class="cat">자격</span><span>지게차운전기능사</span><span class="d">2023.09</span></div>
+  <div class="cert-row"><span class="cat">자격</span><span>컴퓨터활용능력 2급</span><span class="d">2022.11</span></div>
+  <div class="cert-row"><span class="cat">자격</span><span>자동차운전면허 1종 보통 · 워드 2급 · ITQ 한글 A · 한국사 3급</span><span class="d">—</span></div>
+  <div class="cert-row"><span class="cat">교육</span><span>생성형 AI 실무 활용 과정 (한국품질재단, 21시간) — 수강 중</span><span class="d">2026.08</span></div>
+  <div class="cert-row"><span class="cat">교육</span><span>3D 캐드(CATIA) 기초 과정 (40시간)</span><span class="d">2023.03</span></div>
+  <div class="cert-row"><span class="cat">학력</span><span>부산○○대학교 기계공학과 졸업 (3.4/4.5)</span><span class="d">2025.02</span></div>
+  <div class="cert-row"><span class="cat">병역</span><span>만기 전역</span><span class="d">2021.03</span></div>
+  <p class="note">시기 미표기 항목은 취득일 확인 후 업데이트 예정.</p>
+</section>
+
+<section>
+  <h2>지금 채우고 있는 것</h2>
+  <div class="learn"><b>ERP (생산관리 모듈)</b> — 실무 사용 경험은 아직 없습니다. 엑셀 기반 재고·발주 관리 경험을 토대로 학습을 시작하려 합니다.</div>
+  <div class="learn"><b>AI 업무 활용</b> — 생성형 AI 실무 활용 과정을 수강하며 문서 정리·데이터 요약 적용법을 익히는 중입니다.</div>
+</section>
+
+<footer>
+  <h2 style="margin-bottom:18px;">연락처</h2>
+  <div class="contact">
+    <span class="email" id="emailText">dohyun.kim.sample@example.com</span>
+    <button class="copy-btn" id="copyBtn" type="button">이메일 복사</button>
+  </div>
+  <p class="foot-meta">부산 거주 · 창원 출퇴근 가능 · 병역필</p>
+</footer>
+
+</div>
+<script>
+  (function () {
+    var btn = document.getElementById('copyBtn');
+    var email = document.getElementById('emailText').textContent.trim();
+    btn.addEventListener('click', function () {
+      function done(){ var o=btn.textContent; btn.textContent='복사됨'; setTimeout(function(){btn.textContent=o;},1600); }
+      function fb(){ var t=document.createElement('textarea'); t.value=email; document.body.appendChild(t); t.select();
+        try{document.execCommand('copy');done();}catch(e){} document.body.removeChild(t); }
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(email).then(done, fb); else fb();
+    });
+  })();
+</script>
+</body>
+</html>
